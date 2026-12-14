@@ -1,0 +1,9 @@
+{
+  // Configuração do Cloudflare Workers (Atividade 9)
+  // Publica os arquivos da raiz do repositório como site estático.
+  "name": "polly",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}
